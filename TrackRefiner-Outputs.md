@@ -93,7 +93,9 @@ The total duration of the process in the format _day:hours:minutes:seconds_.
 
 Maximum and average CPU and memory usage during the execution of TrackRefiner.
 
-Example: [log.txt](https://github.com/user-attachments/files/18580441/log.txt)
+Example: 
+[log.txt](https://github.com/user-attachments/files/18586020/log.txt)
+
 
 
 ### plots
