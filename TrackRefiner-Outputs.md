@@ -216,7 +216,9 @@ File Examples:
 
 The pickle_files directory is created by Trackrefiner if you enable the option to save results in `.pickle` format. This happens when you pass the `-k` or `--save_pickle` argument to the `trackrefiner-cli` or select the `Save in .pickle format` option in the `trackrefiner-gui`.
 
-Example: [pickle_files.zip](https://github.com/user-attachments/files/18565780/pickle_files.zip)
+Example: 
+[pickle_files.zip](https://github.com/user-attachments/files/18586103/pickle_files.zip)
+
 
 
 How to read this file:
