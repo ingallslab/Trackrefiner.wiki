@@ -237,7 +237,7 @@ The average <a href='Reported-Feature-Explanations#instant_velocity'>Instant_Vel
 
 
 ### Converted Units:
-The units of the following columns have been converted from pixels to micrometers using the <a href='https://github.com/ingallslab/Trackrefiner/wiki/How-to-Run-TrackRefiner#pixel-per-micron-optional'>conversion factor</a> provided by the user as input to TrackRefiner:
+The units of the following columns have been converted from pixels to micrometers using the <a href='How-to-Run-TrackRefiner#pixel-per-micron-optional'>conversion factor</a> provided by the user as input to TrackRefiner:
 - AreaShape_Center_X, AreaShape_Center_Y, Location_Center_X, Location_Center_Y (center coordinates of bacteria)
 - AreaShape_MajorAxisLength
 - AreaShape_MinorAxisLength
