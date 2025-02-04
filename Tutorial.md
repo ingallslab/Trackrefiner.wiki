@@ -48,7 +48,7 @@ In our previous study, <a href='https://journals.asm.org/doi/10.1128/spectrum.00
 
 On the following page, you can see how to install CellProfiler and add the Omnipose plugin into it, along with our suggested pipeline for analyzing bacterial data:
 
-<a href='https://github.com/Ati-74/Image-processing-pipelines/tree/main/CellProfiler_Omnipose%20Pipelines'>Installation Guide for CellProfiler and Plugins</a>
+<a href='https://github.com/ingallslab/Image-processing-pipelines/tree/main/CellProfiler_Omnipose%20Pipelines'>Installation Guide for CellProfiler and Plugins</a>
 
 ### Required Outputs from CellProfiler
 The CellProfiler pipeline you use should export the following files and directories:
