@@ -1,7 +1,7 @@
 To install TrackRefiner, three different methods are available:
 
 ## Option 1: Install via Conda (Recommended)
-You can install TrackRefiner using Conda with the following command:
+You can install TrackRefiner using <a href='https://anaconda.org/ingalls-lab/trackrefiner'>Conda</a> with the following command:
 
 ```
 conda create -n trackrefiner -c ingalls-lab trackrefiner
@@ -22,7 +22,7 @@ conda activate Trackrefiner
 
 
 ## Option 2: Install via pip
-You can install TrackRefiner directly using pip:
+You can install TrackRefiner directly using <a href='https://pypi.org/project/TrackRefiner/'>pip</a>:
 
 ```
 pip install TrackRefiner
