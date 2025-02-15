@@ -11,4 +11,6 @@ Welcome to the Trackrefiner wiki!
 
 5. [TrackRefiner Outputs](TrackRefiner-Outputs)
 
-6. [Developers](Developers)
+6. [Visualizing and Editing Bacterial Tracking](Visualizing-and-Editing-Bacterial-Tracking)
+
+7. [Developers](Developers)
