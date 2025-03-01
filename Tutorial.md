@@ -28,7 +28,7 @@ Jitter can significantly affect tracking accuracy. To reduce jitter, you can use
 trackrefiner-jitter-remover -i raw_images_K12 -o modified_images_K12
 ```
 
-In this script, the `-i` argument specifies the folder containing your input images, which can be the output from the <a href='Tutorial#11-enhancing-image-quality'>Enhancing Image Quality</a> step or your raw images if their quality is sufficient. The `-o` argument defines the output directory where the corrected images will be saved. This script removes jitter from the specified folder of images using phase cross-correlation and saves the aligned images to the designated output directory.
+In this script, the `-i` argument specifies the folder containing your input images, which can be the output from the <a href='Tutorial#11-enhancing-image-quality'>Enhancing Image Quality</a> step or your raw images if their quality is sufficient. The `-o` argument defines the output directory where the corrected images will be saved. This script removes jitter from the specified folder of images using phase cross-correlation and saves the aligned images to the designated output directory. **It supports grayscale and RGB images**.
 
 **Note:** If the amount of jitter in your images is high, this script will reduce it but may not completely eliminate it. It’s a good idea to visually inspect your images before and after jitter removal to evaluate the improvements.
 
