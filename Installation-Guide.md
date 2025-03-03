@@ -1,12 +1,14 @@
 To install TrackRefiner, three different methods are available:
 
-## Option 1: Install via Conda (Recommended)
+## Option 1: Install via Conda (Recommended for Linux and Windows)
 You can install TrackRefiner using <a href='https://anaconda.org/ingalls-lab/trackrefiner'>Conda</a> with the following command:
 
 ```
 conda create -n trackrefiner -c ingalls-lab trackrefiner
 conda activate trackrefiner
 ```
+
+This installation method is recommended for Linux and Windows operating systems but not for macOS.
 
 ## Create a Conda Environment (optional but recommended)
 
