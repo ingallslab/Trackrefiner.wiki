@@ -90,7 +90,6 @@ Enables or disables cell type assignment. Default: _Enabled_ (checked).
 
 **Options:**
 -   LogisticRegression (default)
--   GaussianProcessClassifier
 -   C-Support Vector Classifier
 
 Classifier for track refining
