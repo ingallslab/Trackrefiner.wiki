@@ -1,14 +1,12 @@
 TrackRefiner supports <b>Python 3.9 to 3.12</b> and can be installed using <b>Conda, pip, or directly from source</b>.
 
-## Option 1: Install via Conda (Recommended for Linux and Windows)
+## Option 1: Install via Conda
 You can install TrackRefiner using <a href='https://anaconda.org/ingalls-lab/trackrefiner'>Conda</a> with the following command:
 
 ```
 conda create -n trackrefiner -c ingalls-lab trackrefiner python=3.12
 conda activate trackrefiner
 ```
-
-This installation method is recommended for Linux and Windows operating systems but not for macOS.
 
 ## Create a Conda Environment (optional but recommended)
 
