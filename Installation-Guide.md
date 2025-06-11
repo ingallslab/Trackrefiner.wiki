@@ -35,7 +35,7 @@ TrackRefiner can also be installed from source by following these steps:
 Use the Git command to clone the TrackRefiner repository to your local machine:
 
 ```
-git clone https://github.com/Ati-74/Trackrefiner.git
+https://github.com/ingallslab/Trackrefiner.git
 ```
 
 ### Install TrackRefiner
