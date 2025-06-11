@@ -28,7 +28,31 @@ Jitter can significantly affect tracking accuracy. To reduce jitter, you can use
 trackrefiner-jitter-remover -i raw_images_K12 -o modified_images_K12
 ```
 
-In this script, the `-i` argument specifies the folder containing your input images, which can be the output from the <a href='Tutorial#11-enhancing-image-quality'>Enhancing Image Quality</a> step or your raw images if their quality is sufficient. The `-o` argument defines the output directory where the corrected images will be saved. This script removes jitter from the specified folder of images using phase cross-correlation and saves the aligned images to the designated output directory. **It supports grayscale and RGB images**.
+In this script, the `-i` argument specifies the folder containing your input images, which can be the output from the <a href='Tutorial#11-enhancing-image-quality'>Enhancing Image Quality</a> step or your raw images if their quality is sufficient. The `-o` argument defines the output directory where the corrected images will be saved. This script removes jitter from the specified folder of images using phase cross-correlation and saves the aligned images to the designated output directory. **It supports grayscale and multi-channel (e.g., RGB or 3-channel fluorescence microscopy images)**.
+
+The script also supports predefined shift correction using the `s` argument. This feature is useful when you calculate alignment shifts based on one set of images and want to apply those same shifts to a different but related set.
+
+To use this option, provide a CSV file using the `-s` argument:
+
+```
+trackrefiner-jitter-remover -i other_images -o aligned_images -s shift.csv
+```
+
+The CSV file must contain three columns:
+- `ImageNumber`: the index of each image in the order they appear (starting from 1)
+- `Shift_X`: the horizontal shift to apply
+- `Shift_Y`: the vertical shift to apply
+
+When this argument is used, the script skips shift estimation and directly applies the shifts specified in the file to each corresponding image in the input folder.
+
+You can also control the direction in which jitter correction is applied. `R` (Reverse) mode processes images from last to first, while `F` (Forward) mode processes images from first to last. 
+
+You can set the processing direction using the `-d` argument:
+
+```
+trackrefiner-jitter-remover -i raw_images -o corrected_images -d F
+```
+By default, the script uses `R`(Reverse) mode (`-d R`).
 
 **Note:** If the amount of jitter in your images is high, this script will reduce it but may not completely eliminate it. It’s a good idea to visually inspect your images before and after jitter removal to evaluate the improvements.
 
